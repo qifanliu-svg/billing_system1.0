@@ -1,0 +1,1 @@
+"D:/qt/Tools/CMake_64/bin/cmake.exe" .. -G "MinGW Makefiles" -DCMAKE_PREFIX_PATH=D:/qt/6.7.3/mingw_64/lib/cmake -DCMAKE_CXX_COMPILER=D:/qt/Tools/mingw1120_64/bin/g++.exe

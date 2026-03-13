@@ -1,0 +1,3 @@
+D:\qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\BillingManagementSystem.dir/objects.a
+D:\qt\Tools\mingw1120_64\bin\ar.exe qc CMakeFiles\BillingManagementSystem.dir/objects.a @CMakeFiles\BillingManagementSystem.dir\objects1.rsp
+D:\qt\Tools\mingw1120_64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\BillingManagementSystem.dir/objects.a -Wl,--no-whole-archive -o BillingManagementSystem.exe -Wl,--out-implib,libBillingManagementSystem.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\BillingManagementSystem.dir\linkLibs.rsp

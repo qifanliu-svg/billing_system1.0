@@ -1,0 +1,1 @@
+-ID:/c++/build -ID:/c++/billing_system -ID:/c++/build/BillingManagementSystem_autogen/include -isystem D:/qt/6.7.3/mingw_64/include/QtCore -isystem D:/qt/6.7.3/mingw_64/include -isystem "D:/qt/6.7.3/mingw_64/mkspecs/win32-g++" -isystem D:/qt/6.7.3/mingw_64/include/QtGui -isystem D:/qt/6.7.3/mingw_64/include/QtWidgets
